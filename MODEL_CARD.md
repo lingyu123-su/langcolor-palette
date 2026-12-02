@@ -1,11 +1,11 @@
-# LangColor E210 model card
+# LangColor Palette model card
 
 ## Model details
 
 - **Task:** A text prompt maps to a fixed-length ordered list of five sRGB HEX colors. Latent sampling can produce alternatives. There is no image input or output.
 - **Encoder:** OpenCLIP ViT-B/32, LAION-2B `laion2b_s34b_b79k`; 512-dimensional normalized pooled features. The original tokenizer has a 77-token context. Encoder weights do not ship with the generator.
 - **Generator:** E210, approximately 18.83M parameters. Five learned queries attend to conditional latent tokens in a six-layer Transformer decoder (hidden 384, 12 heads, FFN 2048). Outputs are normalized Lab coordinates converted to sRGB with gamut clipping.
-- **Provenance:** The legacy E210 checkpoint matches the archived deployment byte for byte. The safetensors release contains the same tensor values and positional-encoding buffer, without pickle, optimizer state or application files. [Download](https://huggingface.co/longyu1315/langcolor-palette-e210) and [artifact hashes](weights.json).
+- **Provenance:** The legacy E210 checkpoint matches the archived deployment byte for byte. The safetensors release contains the same tensor values and positional-encoding buffer, without pickle, optimizer state or application files. [Download](https://huggingface.co/longyu1315/langcolor-palette) and [artifact hashes](weights.json).
 
 ## Data and training
 
