@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.egg-info/
+build/
+dist/
+*.pth
+*.pt
+*.safetensors
+*.onnx*
+.env*

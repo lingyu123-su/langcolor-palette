@@ -1,0 +1,15 @@
+{
+  "model": "LangColor E210",
+  "generator": {
+    "filename": "langcolor-e210.safetensors",
+    "repo_id": "longyu1315/langcolor-palette-e210",
+    "sha256": "61b86733e5287d0c5083367176fdf7d629bc3163c31c1c73a6ae5ca9ae452270",
+    "legacy_source_sha256": "af11485f385f98b412b04a0bf3ca1c341df4d2b8998c478480b25ec2830aac06"
+  },
+  "encoder": {
+    "repo_id": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+    "revision": "1a25a446712ba5ee05982a381eed697ef9b435cf",
+    "filename": "open_clip_model.safetensors",
+    "sha256": "ac4f8c4b88af6d963118cbf40ad93176d092abbedfcb752601ae1866352656e6"
+  }
+}

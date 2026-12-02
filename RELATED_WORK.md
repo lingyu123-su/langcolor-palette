@@ -1,0 +1,16 @@
+# Related work: text to color palette
+
+These references distinguish systems that return a palette from systems that use a palette to colorize or generate an image.
+
+| Work | Approach | Relation to LangColor E210 |
+| --- | --- | --- |
+| [Text2Colors, Bahng et al., ECCV 2018](https://arxiv.org/abs/1804.04128) ([code](https://github.com/awesome-davian/Text2Colors)) | A conditional GAN with recurrent text and color generation; a separate network uses palettes for grayscale colorization. PAT has 10,183 text/five-color examples. | A direct task precedent. LangColor uses a pretrained OpenCLIP encoder and parallel Transformer color queries rather than the recurrent TPN. |
+| [Generating Compositional Color Representations from Text, Maheshwari et al., CIKM 2021](https://arxiv.org/abs/2109.10477) | Uses an adversarial model to predict color distributions for attribute-object pairs and samples representative palettes from them. | A useful comparison for compositional prompts; the model predicts a color distribution rather than a fixed list of five colors. |
+| [Multimodal Color Recommendation in Vector Graphic Documents, Qiu et al., ACM MM 2023](https://arxiv.org/abs/2308.04118) ([code](https://github.com/CyberAgentAILab/text2palette)) | CLIP-based text and palette attention for color completion and full palette generation; derives labels and palettes from document data. | The full-palette task is a direct baseline. The completion task is separate and should not be conflated with free-text generation. |
+| [PaletteLab, hcmok](https://github.com/hcmok/palettelab) | An open repository describing a CLIP-conditioned autoregressive Transformer in Lab, stochastic latent conditioning, and reconstruction plus Hungarian matching. The repository reports 98,863 training pairs. | The closest implementation found. LangColor emits five colors in parallel rather than autoregressively. This is a repository comparison, not a peer-reviewed performance comparison. |
+| [ColorGPT: Leveraging Large Language Models for Multimodal Color Recommendation, Xia et al., 2025](https://arxiv.org/abs/2508.08987) | Prompts a pretrained LLM for palette completion and full palette generation. | A prompt-only comparison, with a different compute and deployment profile from a dedicated local generator. |
+| [Color2Vec, Xu et al., ACM TOCHI](https://doi.org/10.1145/3571816) | Builds word-color associations from web images and clusters the resulting colors. | A retrieval/association baseline and a reminder that cultural context affects word-color associations. |
+
+An adjacent approach is [Prompt2Color](https://www.sciencedirect.com/science/article/abs/pii/S0097849325002602), which derives palettes through generated/reference imagery rather than decoding the color values directly. Work such as [Palette Aligned Image Diffusion](https://arxiv.org/abs/2509.02000) primarily solves the opposite direction: using a supplied palette to generate an image.
+
+For a public comparison, use newly authored prompts with no training-set matches; report explicit color match, perceptual color distance, diversity across seeds, blinded human preference, and separately measured local latency. No ranking against these systems is implied by this release candidate.

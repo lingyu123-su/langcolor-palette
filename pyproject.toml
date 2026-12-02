@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langcolor-palette"
+version = "0.1.0rc1"
+description = "LangColor E210: five-color palettes from text"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "torch==2.8.0",
+    "torchvision==0.23.0",
+    "open-clip-torch==3.3.0",
+    "huggingface-hub==0.36.2",
+    "safetensors==0.7.0",
+]
+
+[project.scripts]
+langcolor-palette = "langcolor_palette.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
