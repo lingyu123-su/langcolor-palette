@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="385" viewBox="0 0 1000 385" role="img" aria-labelledby="title desc">
+  <title id="title">One prompt, four color directions</title>
+  <desc id="desc">Four actual palettes from the same coastal prompt, without a color hint and with red, blue or green appended.</desc>
+  <defs><rect id="swatch" width="146" height="38" rx="4"/></defs>
+  <rect width="1000" height="385" fill="#F4F5F1"/>
+  <g fill="#1F2726" font-family="system-ui, -apple-system, sans-serif">
+    <text x="36" y="45" font-size="30" font-weight="700">One prompt, four color directions</text>
+    <text x="36" y="74" font-size="16" fill="#4C6058">ocean blue summer beach</text>
+    <text x="964" y="74" text-anchor="end" font-size="15" fill="#4C6058">Actual LangColor output</text>
+    <g transform="translate(36 103)">
+      <text y="25" font-size="17" font-weight="600">Unspecified</text>
+      <use href="#swatch" x="165" fill="#1E5ED9"/>
+      <use href="#swatch" x="319" fill="#2BB2DD"/>
+      <use href="#swatch" x="473" fill="#EAE1CB"/>
+      <use href="#swatch" x="627" fill="#997F5D"/>
+      <use href="#swatch" x="781" fill="#675335"/>
+      <g font-family="monospace" font-size="13" text-anchor="middle">
+        <text x="238" y="55">#1E5ED9</text>
+        <text x="392" y="55">#2BB2DD</text>
+        <text x="546" y="55">#EAE1CB</text>
+        <text x="700" y="55">#997F5D</text>
+        <text x="854" y="55">#675335</text>
+      </g>
+    </g>
+    <g transform="translate(36 168)">
+      <text y="25" font-size="17" font-weight="600">;red</text>
+      <use href="#swatch" x="165" fill="#FB041B"/>
+      <use href="#swatch" x="319" fill="#F99300"/>
+      <use href="#swatch" x="473" fill="#F5FFFF"/>
+      <use href="#swatch" x="627" fill="#25C3D3"/>
+      <use href="#swatch" x="781" fill="#225F7C"/>
+      <g font-family="monospace" font-size="13" text-anchor="middle">
+        <text x="238" y="55">#FB041B</text>
+        <text x="392" y="55">#F99300</text>
+        <text x="546" y="55">#F5FFFF</text>
+        <text x="700" y="55">#25C3D3</text>
+        <text x="854" y="55">#225F7C</text>
+      </g>
+    </g>
+    <g transform="translate(36 233)">
+      <text y="25" font-size="17" font-weight="600">;blue</text>
+      <use href="#swatch" x="165" fill="#9DE1F1"/>
+      <use href="#swatch" x="319" fill="#75BBCF"/>
+      <use href="#swatch" x="473" fill="#A3CEE9"/>
+      <use href="#swatch" x="627" fill="#006693"/>
+      <use href="#swatch" x="781" fill="#003666"/>
+      <g font-family="monospace" font-size="13" text-anchor="middle">
+        <text x="238" y="55">#9DE1F1</text>
+        <text x="392" y="55">#75BBCF</text>
+        <text x="546" y="55">#A3CEE9</text>
+        <text x="700" y="55">#006693</text>
+        <text x="854" y="55">#003666</text>
+      </g>
+    </g>
+    <g transform="translate(36 298)">
+      <text y="25" font-size="17" font-weight="600">;green</text>
+      <use href="#swatch" x="165" fill="#0068DE"/>
+      <use href="#swatch" x="319" fill="#43A94B"/>
+      <use href="#swatch" x="473" fill="#D1BB2D"/>
+      <use href="#swatch" x="627" fill="#9BDF41"/>
+      <use href="#swatch" x="781" fill="#2F6E6F"/>
+      <g font-family="monospace" font-size="13" text-anchor="middle">
+        <text x="238" y="55">#0068DE</text>
+        <text x="392" y="55">#43A94B</text>
+        <text x="546" y="55">#D1BB2D</text>
+        <text x="700" y="55">#9BDF41</text>
+        <text x="854" y="55">#2F6E6F</text>
+      </g>
+    </g>
+  </g>
+</svg>
